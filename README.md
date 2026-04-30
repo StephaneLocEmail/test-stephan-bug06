@@ -1,0 +1,1 @@
+# test-stephan-bug06
